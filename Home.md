@@ -4,7 +4,7 @@ _1.Downloading and Installing Node JS:_
 
 <img width="198" alt="image" src="https://github.com/SOWMIYA29072005/7376222AD204/assets/120078155/929bae1d-6888-4cd9-a87f-02c9cb432a5c">
 
-2.NODE : _Creating a folder NODE in VS Code and executing a basic Hello World code:_ 
+2.NODE : _Creating a folder NODE in VS Code and executing a basic Hello World program:_ 
 
 <img width="365" alt="image" src="https://github.com/SOWMIYA29072005/7376222AD204/assets/120078155/a933f7f8-e886-4c17-ba1a-8286252490cf">
 
@@ -16,6 +16,8 @@ _4.Creating an Angular application using commands:_
 
 <img width="579" alt="image" src="https://github.com/SOWMIYA29072005/7376222AD204/assets/120078155/926f1e95-dd67-4453-a32b-a3262aa30685">
 
+5.EXPRESS : Executing a basic program under EXPRESS folder in VS Code: 
 
+<img width="302" alt="image" src="https://github.com/SOWMIYA29072005/7376222AD204/assets/120078155/5dc54a68-939e-4a47-b718-b3adf05cc85e">
 
 
