@@ -1,7 +1,7 @@
 Welcome to the 7376222AD204 wiki!
 
-_1.Downloading and Installing Node JS:_
- 
+1.Downloading and Installing Node JS:
+
 <img width="198" alt="image" src="https://github.com/SOWMIYA29072005/7376222AD204/assets/120078155/929bae1d-6888-4cd9-a87f-02c9cb432a5c">
 
 2.NODE : Creating a folder NODE in VS Code and executing a basic Hello World code: 
