@@ -7,7 +7,8 @@ Welcome to the 7376222AD204 wiki!
 
 <img width="430" alt="image" src="https://github.com/SOWMIYA29072005/7376222AD204/assets/120078155/6b442c6a-fe2c-4fb0-9844-96f23b856570">
 
-<img width="764" alt="image" src="https://github.com/SOWMIYA29072005/7376222AD204/assets/120078155/005e96e7-aeb1-483d-be9d-26fe2306248d">
+<img width="579" alt="image" src="https://github.com/SOWMIYA29072005/7376222AD204/assets/120078155/926f1e95-dd67-4453-a32b-a3262aa30685">
+
 
 
 
