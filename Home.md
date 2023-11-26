@@ -4,11 +4,11 @@ _1.Downloading and Installing Node JS:_
 
 <img width="198" alt="image" src="https://github.com/SOWMIYA29072005/7376222AD204/assets/120078155/929bae1d-6888-4cd9-a87f-02c9cb432a5c">
 
-_2._NODE : _Creating a folder NODE in VS Code and executing a basic Hello World code:_ 
+2.NODE : _Creating a folder NODE in VS Code and executing a basic Hello World code:_ 
 
 <img width="365" alt="image" src="https://github.com/SOWMIYA29072005/7376222AD204/assets/120078155/a933f7f8-e886-4c17-ba1a-8286252490cf">
 
-_3._ANGULAR : _Installing Angular CLI and displaying the version:_
+3.ANGULAR : _Installing Angular CLI and displaying the version:_
 
 <img width="430" alt="image" src="https://github.com/SOWMIYA29072005/7376222AD204/assets/120078155/6b442c6a-fe2c-4fb0-9844-96f23b856570">
 
