@@ -24,9 +24,14 @@ _4.Creating an Angular application using commands:_
 
 <img width="847" alt="image" src="https://github.com/SOWMIYA29072005/7376222AD204/assets/120078155/6532250a-b965-4352-897b-273d5a47fc4c">
 
-7.Creating a DB 7376222AD204 and creating a collection under this DB:
+_7.Creating a DB 7376222AD204 and creating a collection under this DB:_
 
 <img width="951" alt="image" src="https://github.com/SOWMIYA29072005/7376222AD204/assets/120078155/274b22e8-322a-4b02-ac1a-e49fb4046abd">
+
+_8.Importing a data under the created collection:_
+
+<img width="957" alt="image" src="https://github.com/SOWMIYA29072005/7376222AD204/assets/120078155/b5adc006-cf07-402a-95ad-19439f656705">
+
 
 
 
