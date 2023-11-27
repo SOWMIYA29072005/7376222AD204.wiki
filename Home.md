@@ -46,7 +46,10 @@ _2.Setting up a Express web server:_
 
 <img width="426" alt="image" src="https://github.com/SOWMIYA29072005/7376222AD204/assets/120078155/9efcebbe-664a-49b1-ad5e-1dba1e06cba1">
 
-_3.Configuring MongoDB database & Mongoose:_
+_3.Server being connected to the database:_
+
+<img width="638" alt="image" src="https://github.com/SOWMIYA29072005/7376222AD204/assets/120078155/4a83bab1-de5d-45b2-89a5-6fd95febfbdc">
+
 
 
 
