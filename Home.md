@@ -50,6 +50,7 @@ _3.Server being connected to the database:_
 
 <img width="638" alt="image" src="https://github.com/SOWMIYA29072005/7376222AD204/assets/120078155/4a83bab1-de5d-45b2-89a5-6fd95febfbdc">
 
+
 <img width="956" alt="image" src="https://github.com/SOWMIYA29072005/7376222AD204/assets/120078155/be6f4e7f-a2c7-4357-bcf8-ef5f4d9a4265">
 
 
