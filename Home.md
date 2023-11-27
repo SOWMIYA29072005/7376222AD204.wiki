@@ -50,8 +50,16 @@ _3.Server being connected to the database:_
 
 <img width="638" alt="image" src="https://github.com/SOWMIYA29072005/7376222AD204/assets/120078155/4a83bab1-de5d-45b2-89a5-6fd95febfbdc">
 
+![image](https://github.com/SOWMIYA29072005/7376222AD204/assets/120078155/49f003ec-18df-4775-928d-0dc4b2f15e73)
+
+_4.Downloading and installing Postman:_
 
 <img width="956" alt="image" src="https://github.com/SOWMIYA29072005/7376222AD204/assets/120078155/be6f4e7f-a2c7-4357-bcf8-ef5f4d9a4265">
+
+_5.Running the localhost server in Postman:_
+
+<img width="674" alt="image" src="https://github.com/SOWMIYA29072005/7376222AD204/assets/120078155/b74151e3-bf1e-4683-a665-c7230043f282">
+
 
 
 
