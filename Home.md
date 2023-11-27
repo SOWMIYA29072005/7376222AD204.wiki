@@ -56,9 +56,13 @@ _4.Downloading and installing Postman:_
 
 <img width="956" alt="image" src="https://github.com/SOWMIYA29072005/7376222AD204/assets/120078155/be6f4e7f-a2c7-4357-bcf8-ef5f4d9a4265">
 
-_5.Running the localhost server in Postman:_
+_5.**GET :** Running the localhost server in Postman:_
 
 <img width="674" alt="image" src="https://github.com/SOWMIYA29072005/7376222AD204/assets/120078155/b74151e3-bf1e-4683-a665-c7230043f282">
+
+_6.**POST :** Creating an entry in the existing DB:_
+<img width="675" alt="image" src="https://github.com/SOWMIYA29072005/7376222AD204/assets/120078155/c4120fd8-fa31-487a-bbf5-e97813bb0ddc">
+
 
 
 
