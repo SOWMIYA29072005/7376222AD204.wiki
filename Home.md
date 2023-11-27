@@ -42,10 +42,11 @@ _1.Installing the modules :_ Express, mongoose and cors
 
 <img width="706" alt="image" src="https://github.com/SOWMIYA29072005/7376222AD204/assets/120078155/cd80c4bb-ae69-49ae-95ce-ae1e13b3fffc">
 
-
 _2.Setting up a Express web server:_
 
 <img width="426" alt="image" src="https://github.com/SOWMIYA29072005/7376222AD204/assets/120078155/9efcebbe-664a-49b1-ad5e-1dba1e06cba1">
+
+_3.Configuring MongoDB database & Mongoose:_
 
 
 
