@@ -20,6 +20,9 @@ _4.Creating an Angular application using commands:_
 
 <img width="302" alt="image" src="https://github.com/SOWMIYA29072005/7376222AD204/assets/120078155/5dc54a68-939e-4a47-b718-b3adf05cc85e">
 
-6.Downloading and installing MongoDB along with MongoDB compass:
+6.MANGODB : _Downloading and installing MongoDB along with MongoDB compass:_
+
+<img width="847" alt="image" src="https://github.com/SOWMIYA29072005/7376222AD204/assets/120078155/6532250a-b965-4352-897b-273d5a47fc4c">
+
 
 
