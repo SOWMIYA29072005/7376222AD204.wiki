@@ -33,6 +33,15 @@ _8.Importing a data under the created collection:_
 <img width="957" alt="image" src="https://github.com/SOWMIYA29072005/7376222AD204/assets/120078155/b5adc006-cf07-402a-95ad-19439f656705">
 
 
+***
+
+
+CREATING A REST API:
+
+<img width="426" alt="image" src="https://github.com/SOWMIYA29072005/7376222AD204/assets/120078155/9efcebbe-664a-49b1-ad5e-1dba1e06cba1">
+
+
+
 
 
 
